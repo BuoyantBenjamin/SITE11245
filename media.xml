@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<game scriptPath="/My7Minutes/DanceMaker/scripts/" mediaPath="/Games/Dance-Maker/media/" loadingimage="my7minutesLogo.swf" splashtimeout="3" tagline="" gametime="60">
+	<sounds>
+		<!--column 1-->
+		<item name="" category="0" type="snd" measures="1" title="BEAT 1" asset="beat_1"/>
+		<item name="" category="0" type="snd" measures="1" title="BEAT 2" asset="beat_2"/>
+		<item name="" category="0" type="snd" measures="2" title="BEAT 3" asset="beat_3"/>
+		<item name="" category="0" type="snd" measures="2" title="BEAT 4" asset="beat_4"/>
+		<item name="" category="0" type="snd" measures="2" title="BEAT 5" asset="beat_5"/>
+		<item name="" category="0" type="snd" measures="2" title="BEAT 6" asset="beat_6"/>
+		<item name="" category="0" type="snd" measures="1" title="BEAT 7" asset="beat_7"/>
+		<item name="" category="0" type="snd" measures="1" title="BEAT 8" asset="beat_8"/>
+		
+		<item name="" category="0" type="snd" measures="1" title="BEAT 9" asset="beat_9"/>
+		
+		<!--column 2-->
+		<item name="" category="1" type="snd" measures="2" title="INST 1" asset="inst_1"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 2" asset="inst_2"/>
+		<item name="" category="1" type="snd" measures="1" title="INST 3" asset="inst_3"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 4" asset="inst_4"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 5" asset="inst_5"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 6" asset="inst_6"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 7" asset="inst_7"/>
+		<item name="" category="1" type="snd" measures="2" title="INST 8" asset="inst_8"/>
+		
+		<item name="" category="1" type="snd" measures="3" title="INST 9" asset="inst_9"/>
+		
+		<!--column 3-->
+		<item name="" category="2" type="snd" measures="1" title="BEAN JUICE" asset="fx_1"/>
+		<item name="" category="2" type="snd" measures="1" title="YOU ARE..." asset="fx_2"/>
+		<item name="" category="2" type="snd" measures="1" title="SHAKE IT" asset="fx_3"/>
+		<item name="" category="2" type="snd" measures="1" title="NIIICE!" asset="fx_4"/>
+		<item name="" category="2" type="snd" measures="1" title="BOW-CHICKIE" asset="fx_5"/>
+		<item name="" category="2" type="snd" measures="1" title="I JUST CAN'T" asset="fx_6"/>
+		<item name="" category="2" type="snd" measures="1" title="BELL" asset="fx_7"/>
+		<item name="" category="2" type="snd" measures="1" title="RECORD SCRATCH" asset="fx_8"/>
+		
+		<item name="" category="2" type="snd" measures="3" title="CUTE" asset="fx_9"/>
+	</sounds>
+	<videos>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE1" asset="vid_hoops_0"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE2" asset="vid_hoops_1"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE3" asset="vid_hoops_2"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE4" asset="vid_hoops_3"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE5" asset="vid_hoops_4"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE6" asset="vid_hoops_5"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE7" asset="vid_hoops_6"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE8" asset="vid_hoops_7"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE9" asset="vid_hoops_8"/>
+		<item name="hoops" category="3" posterframe="5" type="vid" measures="1" title="DANCE10" asset="vid_hoops_9"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE1" asset="vid_yoyo_0"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE2" asset="vid_yoyo_1"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE3" asset="vid_yoyo_2"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE4" asset="vid_yoyo_3"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE5" asset="vid_yoyo_4"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE6" asset="vid_yoyo_5"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE7" asset="vid_yoyo_6"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE8" asset="vid_yoyo_7"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE9" asset="vid_yoyo_8"/>
+		<item name="yoyo" category="4" posterframe="5" type="vid" measures="1" title="DANCE10" asset="vid_yoyo_9"/>
+		
+	</videos>
+	<backgrounds>
+		<item name="background 1" category="5" type="bkg" title="BACKGROUND 1" asset="background_1.jpg"/>
+		<item name="background 2" category="5" type="bkg" title="BACKGROUND 2" asset="background_2.jpg"/>
+		<item name="background 3" category="5" type="bkg" title="BACKGROUND 3" asset="background_3.jpg"/>
+		<item name="background 4" category="5" type="bkg" title="BACKGROUND 4" asset="background_4.jpg"/>
+		<item name="background 5" category="5" type="bkg" title="BACKGROUND 5" asset="background_5.jpg"/>
+	</backgrounds>	
+	<words>
+		<item name="" category="1" words="agreeable,amused,brave,calm,charming,cheerful,comfortable,cooperative,courageous,delightful,determined,eager,elated,enchanting,encouraging,energetic,enthusiastic,excited,exuberant,fair,faithful,fantastic,fine,friendly,funny,gentle,glorious,good,happy,healthy,helpful,hilarious,jolly,joyous,kind,lively,lovely,lucky,nice,obedient,perfect,pleasant,proud,relieved,silly,smiling,splendid,successful,thankful,thoughtful,victorious,vivacious,witty,wonderful,zealous,zany" />
+		<item name="" category="2" words="adorable,adventurous,aggressive,alert,attractive,average,beautiful,blue eyed,bloody,blushing,bright,clean,clear,cloudy,colorful,crowded,cute,dark,drab,distinct,dull,elegant,excited,fancy,filthy,glamorous,gleaming,gorgeous,graceful,grotesque,handsome,homely,light,long,magnificent,misty,motionless,muddy,old-fashioned,plain,poised,precious,quaint,shiny,smoggy,sparkling,spotless,stormy,strange,ugly,ugliest,unsightly,unusual,wide-eyed" />
+		<item name="" category="3" words="actor,airplane,airport,beef,birthday,boy,butter ,cherries,cobweb,coil,cracker,dinner,eggnog,elbow,fireman,flavor,glove,glue,goldfish,goose,hair,haircut,hobbies,holiday,jellyfish,ladybug,mailbox,number,oatmeal,pail,pancake,pear,pest,popcorn,queen,quicksand,quilt,rainstorm,scarecrow,scarf,stream,street,sugar,throne,toothpaste,twig,volleyball,wood,wrench" />
+	</words>	
+</game>
